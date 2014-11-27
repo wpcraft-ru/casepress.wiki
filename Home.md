@@ -1,1 +1,1 @@
-Welcome to the casepress wiki!
+Добро пожаловать в царствие документации!
